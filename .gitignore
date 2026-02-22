@@ -1,0 +1,31 @@
+# Dependências (Nunca envie esta pasta!)
+node_modules/
+jspm_packages/
+
+# Logs do sistema e erros
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variáveis de ambiente (Segurança!)
+.env
+.env.test
+.env.local
+
+# Build e Saídas (Pastas geradas por compiladores)
+dist/
+build/
+.next/
+out/
+.nuxt/
+
+# Cobertura de testes
+coverage/
+.nyc_output
+
+# Cache de ferramentas
+.eslintcache
+.npm
+.cache
